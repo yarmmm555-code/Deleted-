@@ -1,0 +1,7 @@
+{
+  "name": "Delete My Messages",
+  "description": "يحذف رسايلك من روم محدد",
+  "authors": [{ "name": "me" }],
+  "main": "index.js",
+  "hash": "4ee8dacf5bfd2539e97fd40eef0fd0de6750bc6d19b9bec3d0bcbdd56f14f299"
+}
